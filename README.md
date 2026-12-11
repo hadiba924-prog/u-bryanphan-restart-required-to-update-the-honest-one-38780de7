@@ -1,37 +1,26 @@
-# The Honest One-Line Popup
+# Restart Required — The Honest One
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![make.fun rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
-[![make.fun reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/hadiba924-prog/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/hadiba924-prog/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-An entry for the [make.fun bounty "Restart Required to Update: The Honest One-Line Popup"](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7).
+Entry for the make.fun bounty: [u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-## The line
+## The one-liner
 
-> Restart required. Field 46 of 47. We counted. The update autosaves — your form doesn't.
+> "Restart required. Field 46 of 47. We counted. The update autosaves — your form doesn't."
 
-One brutally honest popup, told in the update's own smug voice: it counted
-your fields, it knows you were a single field away from finishing, and it
-saves itself — not your form. The joke lands in three beats: the setup (46
-of 47), the menace (we counted), and the sting (the update autosaves, your
-form doesn't).
+87 characters. One sentence that lands because it is painfully specific: the endless form, the update that restarts everything, and the quiet betrayal that the update saved itself while your work did not.
+
+## Why this one
+
+Most restart jokes stop at "have you tried turning it off and on again." This one counts the fields — 46 of 47 — because anyone who has filled a long form knows exactly how far from done that feels. The punchline flips the blame: the update protected itself, not you.
 
 ## How it works
 
-`main.ts` (Node 22, standard library only) writes that single line to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` — `/output` when the variable is not set —
-with no trailing newline. A built-in guard refuses to write anything outside
-the bounty's 1–199 character gate, so a bad line fails loudly instead of
-shipping a bad file. The output is fully deterministic: run it twice and the
-bytes are identical.
+`main.ts` is a small, dependency-free Node 22 script (stdlib only). It writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` with no trailing newline, and enforces the bounty guard: the line must be between 1 and 199 characters long. Run it with `node main.ts` and the output file appears in the directory given by the environment variable.
 
-## Run it
+## Files
 
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
-cat /tmp/out/entry.txt
-```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+- `main.ts` — the generator script
+- `entry.txt` — the generated entry (produced by running the script)
